@@ -1,0 +1,42 @@
+name: Report a search bug
+description: Report a problem with search or filters on Sound Nerds.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for search problems only. **Issues are public.** Use fictional examples and leave out personal details, application links, screenshots and logs.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did you see the problem?
+      options:
+        - Sound Nerds job board
+        - Offline demo
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser version and operating system
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: List the shortest steps, including the search terms and filters you used.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to see?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What did you see instead?
+    validations:
+      required: true

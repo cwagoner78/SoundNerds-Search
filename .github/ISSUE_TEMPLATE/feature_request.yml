@@ -1,0 +1,26 @@
+name: Suggest a search feature
+description: Suggest a way to make audio jobs easier to find on Sound Nerds.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for search and filter suggestions only. **Issues are public.** Use fictional examples and leave out personal details, application links, screenshots and logs.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to find?
+      description: Give a short example of a search and explain what gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How should search work for that example?
+      description: Describe what you would type or select and which results you would expect.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Where would this help?
+      description: Mention the job board or offline demo and any browser or device constraints.

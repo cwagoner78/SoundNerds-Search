@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sound Nerds · Audio job search demo</title>
+  <link rel="icon" href="assets/icon.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="sample.js" defer></script>
+  <script src="search.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand"><img src="assets/icon.webp" width="32" height="32" alt=""> Sound Nerds</div>
+      <h1>Audio job search</h1>
+      <p>Offline demo with fictional listings</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="results">
+      <h2 id="count" role="status" aria-live="polite">Search jobs</h2>
+      <a href="https://soundnerds.io/#jobs">Browse live jobs ↗</a>
+    </div>
+    <noscript>Enable JavaScript to run the search demo.</noscript>
+    <div class="bar">
+      <input id="q" type="search" placeholder="Search title, company or city" aria-label="Search jobs">
+      <select id="cat" aria-label="Specialty">
+        <option value="">All sound work</option>
+        <option value="sound-design">Sound design</option>
+        <option value="game-audio">Game audio</option>
+        <option value="live-sound">Live sound</option>
+        <option value="broadcast">Broadcast and radio</option>
+        <option value="recording-mixing">Recording and mixing</option>
+        <option value="podcast-dialogue">Podcast and dialogue</option>
+        <option value="music">Music</option>
+      </select>
+      <select id="type" aria-label="Job type">
+        <option value="">Any type</option>
+        <option value="gig">Gigs</option>
+        <option value="part-time">Part-time</option>
+        <option value="full-time">Full-time</option>
+      </select>
+      <select id="sort" aria-label="Sort">
+        <option value="pay">Pay listed first</option>
+        <option value="new">Newest first</option>
+        <option value="az">Company A to Z</option>
+      </select>
+    </div>
+    <div class="ticks">
+      <label><input id="remote" type="checkbox">Remote only</label>
+      <label><input id="pay" type="checkbox">Only jobs that list pay</label>
+    </div>
+    <ul class="jobs" id="list" aria-label="Search results"></ul>
+    <div id="none" hidden>
+      <p>Nothing matches that yet.</p>
+      <button id="clear" type="button">Clear filters</button>
+    </div>
+    <button id="more" type="button" hidden>Show all</button>
+    <template id="job">
+      <li>
+        <a href="#details" aria-haspopup="dialog">
+          <b></b><em></em><span></span><span></span>
+        </a>
+      </li>
+    </template>
+    <dialog id="details" aria-labelledby="title">
+      <h2 id="title"></h2>
+      <p id="company"></p>
+      <ul></ul>
+      <p class="note">Fictional listing for the search demo.</p>
+      <form method="dialog"><button autofocus>Close</button></form>
+    </dialog>
+  </main>
+</body>
+</html>
